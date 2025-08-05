@@ -3,7 +3,7 @@
 Перед установкой необходимо заполнить .env файл.
 
 ```bash
-cp env.example .env
+cp example.env .env
 ```
 
 Генерация API ключа
